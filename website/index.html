@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דנה רווח</title>
+<meta name="description" content="דנה רווח – גוף, נפש ורוח. ליווי אישי, ריברסינג, פרחי באך, הילינג, סדנאות וריטריטים ברעננה ובעמק חפר.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  hushed, warm, personal: a quiet room in nature, never clinical
+   IDEA   the clay bowl: what we carry, what we release, the room we make for the new
+   PICTURE a hand-thrown terracotta bowl on sage linen; seeds and leaves lift out of it, roots grow under it
+   COLOUR Dana's palette: olive #4C5943, sage #A8B39A, cream #F5F1E7, sand #CBB79E, earth #A77358; night = same room at dusk
+   TYPE   Frank Ruhl Libre (light, large) + Assistant
+   LAYOUT laptop: title in the quiet corner, bowl fills the sage field; phone: title, bowl, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f1e7,#1b1f18);
+--paper:light-dark(#fbf9f3,#232820);
+--ink:light-dark(#2a2e25,#efe9dc);
+--soft:light-dark(#5b5d50,#bfb8a6);
+--olive:light-dark(#4c5943,#a8b39a);
+--sage:light-dark(#a8b39a,#2f3829);
+--sage2:light-dark(#dce1d2,#262d22);
+--clay:light-dark(#a77358,#c99478);
+--clayd:light-dark(#86593f,#a77358);
+--earth:light-dark(#7a5a44,#cbb79e);
+--sand:light-dark(#cbb79e,#3a382d);
+--line:light-dark(#ddd3bf,#3a4234);
+--btn:light-dark(#4c5943,#cfd6c2);
+--btnink:light-dark(#f5f1e7,#1b1f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:var(--olive);text-underline-offset:3px}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(40px,6.4vw,76px);font-weight:300}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:300}
+h3{font-size:22px;font-weight:500}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--soft)}
+.note{font-size:14px;color:var(--soft)}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--paper);padding:8px 14px;z-index:50}
+.skip:focus{inset-inline-start:8px}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:4px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1240px;margin-inline:auto;padding:12px max(4vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo b{font:400 24px/1 "Frank Ruhl Libre",serif}
+.logo span{display:block;font-size:13px;color:var(--soft)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink);text-decoration:none;font-size:16px;padding:8px 0;display:inline-block;border-bottom:1px solid transparent}
+nav a[aria-current=page]{border-color:var(--clay)}
+nav a:hover{color:var(--olive)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;min-height:44px;padding:0 18px;font:inherit;cursor:pointer}
+@media(max-width:980px){.menu{display:block}nav{position:absolute;inset-inline:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none}nav.open{display:block}nav ul{flex-direction:column;padding:8px max(4vw,16px) 18px}nav a{padding:10px 0;font-size:18px}}
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Assistant,sans-serif;text-decoration:none;border:1px solid var(--btn);cursor:pointer}
+.btn.p{background:var(--btn);color:var(--btnink)}
+.btn.g{background:transparent;color:var(--ink)}
+.btn.c{background:var(--clay);border-color:var(--clay);color:#fff}
+.btn:hover{filter:brightness(1.07)}
+/* pages */
+.page{display:none}.page.on{display:block}
+/* hero */
+.hero{background:var(--sage);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,60px);align-items:center;min-height:min(86svh,780px)}
+.hero h1{margin-bottom:.3em}
+.hero .sub{font:400 clamp(20px,2vw,25px)/1.45 "Frank Ruhl Libre",serif;color:var(--ink);margin-bottom:1.2em}
+.bowl{width:100%;height:auto;display:block}
+.float{animation:rise 9s ease-in-out infinite}
+.float.b{animation-delay:-3s}.float.c{animation-delay:-6s}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@media(prefers-reduced-motion:reduce){.float{animation:none}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.hero .pic{order:2;max-width:440px;margin-inline:auto}.hero .btns{order:3}}
+/* bowl philosophy band */
+.dark{background:var(--olive);color:var(--btnink)}
+.dark .lede,.dark .note{color:color-mix(in srgb,var(--btnink) 80%,transparent)}
+.dark a{color:inherit}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.qs{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.qs li{break-inside:avoid;padding:10px 0;border-top:1px solid var(--line);font:300 19px/1.4 "Frank Ruhl Libre",serif}
+@media(max-width:600px){.qs{columns:1}}
+/* stages */
+.stages{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.stages ol{list-style:none;margin:0;padding:0}
+.stages li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.stages li i{width:40px;height:40px;border-radius:50%;background:var(--sage2);border:1px solid var(--olive);display:block;position:relative;top:4px}
+.stages li:nth-child(4) i{background:var(--clay);border-color:var(--clay)}
+.stages h3{margin:0 0 2px}
+.stages p{margin:0;color:var(--soft)}
+@media(max-width:760px){.stages{grid-template-columns:minmax(0,1fr)}.stages svg{max-width:380px;margin-inline:auto;display:block}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.card h3{margin-bottom:8px}
+.card p{color:var(--soft);font-size:16px}
+.card .more{margin-top:auto;font-weight:600}
+.tag{display:inline-block;font-size:14px;color:var(--olive);margin-bottom:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft);margin:4px 0 14px}
+.meta span{white-space:nowrap}
+.photo{background:repeating-linear-gradient(135deg,var(--sand) 0 10px,color-mix(in srgb,var(--sand) 70%,var(--bg)) 10px 20px);border-radius:200px 200px 18px 18px;min-height:340px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft);font-size:15px;border:1px dashed var(--line)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:18px;margin:26px 0}
+.facts div{border-top:1px solid var(--olive);padding-top:10px}
+.facts b{display:block;font:300 30px/1.2 "Frank Ruhl Libre",serif;white-space:nowrap}
+.facts span{font-size:15px;color:var(--soft)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px}
+.tools article{padding:22px 0;border-top:1px solid var(--line)}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.creds ul{margin:0;padding-inline-start:20px}
+.creds li{margin-bottom:6px}
+.disc{border-inline-start:3px solid var(--clay);padding:6px 16px;font-size:15px;color:var(--soft);max-width:70ch}
+/* events */
+.ev{display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+.ev .d{font:300 40px/1 "Frank Ruhl Libre",serif;color:var(--clay);white-space:nowrap}
+.ev .d small{display:block;font:15px Assistant,sans-serif;color:var(--soft);margin-top:6px}
+.ev h3{margin:0 0 4px}
+.ev p{margin:0;color:var(--soft);font-size:16px}
+.seats{font-size:14px;white-space:nowrap}
+.seats.low{color:var(--clay);font-weight:600}
+@media(max-width:700px){.ev{grid-template-columns:minmax(0,1fr);gap:8px}}
+.flow{list-style:none;margin:0;padding:0;counter-reset:f}
+.flow li{position:relative;padding:12px 0 12px;padding-inline-start:30px;border-top:1px solid var(--line)}
+.flow li::before{content:"";position:absolute;inset-inline-start:4px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--clay)}
+/* forms */
+form{display:grid;gap:14px;max-width:560px}
+label{font-size:15px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:16px Assistant,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{width:22px;min-height:22px;height:22px;margin-top:3px;flex:none;accent-color:var(--olive)}
+.ok{display:none;background:var(--sage2);border:1px solid var(--olive);border-radius:12px;padding:14px 16px;font-size:15px}
+.ok.on{display:block}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px)}
+/* journal */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.chips button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font:15px Assistant,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--olive);color:var(--btnink);border-color:var(--olive)}
+.mag{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px 28px}
+.mag article svg{display:block;width:100%;height:auto;border-radius:16px;margin-bottom:14px;background:var(--sage2)}
+.mag article.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.mag article.big h3{font-size:clamp(26px,3vw,36px);font-weight:300}
+@media(max-width:700px){.mag article.big{grid-template-columns:minmax(0,1fr);gap:0}}
+.mag h3{font-size:22px}
+.mag p{color:var(--soft);font-size:16px}
+.verse{margin:0;padding:clamp(28px,4vw,48px) 0;text-align:center}
+.verse p{font:300 clamp(24px,3vw,36px)/1.5 "Frank Ruhl Libre",serif;max-width:30ch;margin:0 auto .4em;text-wrap:balance}
+.verse cite{font-style:normal;font-size:15px;color:var(--ink);opacity:.75}
+.verse.s p{font-size:clamp(20px,2.2vw,26px)}
+.verse.in{text-align:start;padding:18px 0 0}
+.verse.in p{margin-inline:0}
+.dark .verse cite{color:inherit;opacity:.8}
+/* legal */
+.legal h3{margin-top:1.4em}
+.legal{max-width:760px}
+/* footer */
+footer{background:var(--olive);color:var(--btnink);padding:56px max(5vw,16px) 28px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px;max-width:1180px;margin-inline:auto}
+footer a{color:inherit}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:6px}
+footer h3{font-size:18px;margin-bottom:10px}
+footer .fine{max-width:1180px;margin:36px auto 0;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--btnink) 25%,transparent);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){footer .cols{grid-template-columns:minmax(0,1fr)}}
+.wa{position:fixed;inset-inline-start:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#2f7d4e;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.wa svg{width:30px;height:30px}
+.proto{background:var(--clay);color:#fff;text-align:center;font-size:14px;padding:6px 16px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div class="proto">גרסת תצוגה ראשונה (שלב א׳). תאריכים, מחירי סדנאות ומספר הוואטסאפ הם לדוגמה, וטפסים עדיין לא נשלחים.</div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#home" aria-label="דנה רווח, עמוד הבית">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 18h30c0 9-7 16-15 16S5 27 5 18z" fill="var(--clay)"/><ellipse cx="20" cy="18" rx="15" ry="3.4" fill="var(--clayd)"/><path d="M20 15c0-5 2-9 6-11-1 4-3 8-6 11z" fill="var(--olive)"/></svg>
+      <div><b>דנה רווח</b><span>גוף, נפש ורוח</span></div>
+    </a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">תפריט</button>
+    <nav id="nav" aria-label="ניווט ראשי">
+      <ul>
+        <li><a href="#home">בית</a></li>
+        <li><a href="#about">אודות</a></li>
+        <li><a href="#approach">הגישה שלי</a></li>
+        <li><a href="#treatments">טיפולים אישיים</a></li>
+        <li><a href="#workshops">סדנאות וריטריטים</a></li>
+        <li><a href="#contact">צור קשר</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HOME ============ -->
+<section class="page" id="p-home" data-title="דנה רווח">
+  <div class="hero band">
+    <div class="wrap">
+      <div>
+        <h1>הדרך חזרה אל עצמך</h1>
+        <p class="sub">מרחב להתבוננות, התפתחות וחיבור בין הגוף, הנפש והרוח.</p>
+        <p>לפעמים אנחנו מרגישים שמשהו בחיים שלנו מבקש להשתנות, אבל לא תמיד יודעים מהו או מאיפה להתחיל.</p>
+        <p>אני מאמינה שמאחורי כל קושי מסתתר סיפור, שמאחורי כל דפוס יש מקור, ושבתוך כל אחד מאיתנו קיימים משאבים שיכולים לתמוך בשינוי.</p>
+        <p><strong>אני מזמינה אותך למסע של היכרות עם עצמך.</strong></p>
+        <div class="btns">
+          <a class="btn p" href="#approach">להכיר את הדרך שלי</a>
+          <a class="btn g" data-wa href="#">לקביעת מפגש אישי</a>
+          <a class="btn g" href="#workshops">לסדנאות ולריטריטים הקרובים</a>
+        </div>
+      </div>
+      <div class="pic">
+        <svg class="bowl" viewBox="0 0 520 520" role="img" aria-label="קערת חרס, ממנה עולים עלים וזרעים, ומתחתיה שורשים">
+          <defs>
+            <linearGradient id="bw" x1="0" x2="1"><stop offset="0" stop-color="var(--clayd)"/><stop offset=".55" stop-color="var(--clay)"/><stop offset="1" stop-color="var(--clayd)"/></linearGradient>
+            <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="var(--bg)" stop-opacity=".9"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></radialGradient>
+            <path id="leaf" d="M0 0C10-14 30-18 44-14 34-2 16 6 0 0z"/>
+          </defs>
+          <circle cx="260" cy="230" r="210" fill="url(#sun)"/>
+          <!-- roots -->
+          <g fill="none" stroke="var(--earth)" stroke-linecap="round" opacity=".55">
+            <path d="M260 410c0 30-14 50-40 70" stroke-width="3"/>
+            <path d="M260 410c4 34 26 52 60 66" stroke-width="3"/>
+            <path d="M236 470c-24 4-44 18-60 36" stroke-width="2"/>
+            <path d="M300 462c18 10 30 26 36 44" stroke-width="2"/>
+            <path d="M260 410c-2 40 2 70 6 100" stroke-width="2.4"/>
+            <path d="M222 484c-4 12-4 22 0 30" stroke-width="1.5"/>
+            <path d="M320 476c14-2 30 2 44 10" stroke-width="1.5"/>
+          </g>
+          <!-- branch behind -->
+          <g fill="none" stroke="var(--olive)" stroke-width="2.4" stroke-linecap="round">
+            <path d="M120 300C150 200 200 130 250 70"/>
+            <path d="M175 190c-20-14-40-18-62-16"/>
+            <path d="M210 130c16-20 36-30 58-32"/>
+          </g>
+          <g fill="var(--olive)">
+            <use href="#leaf" transform="translate(113 174) rotate(-160) scale(.8)"/>
+            <use href="#leaf" transform="translate(268 98) rotate(-30) scale(.75)"/>
+            <use href="#leaf" transform="translate(150 240) rotate(-120) scale(.7)"/>
+            <use href="#leaf" transform="translate(196 156) rotate(-70) scale(.7)"/>
+            <use href="#leaf" transform="translate(234 96) rotate(-110) scale(.6)"/>
+          </g>
+          <!-- shadow -->
+          <ellipse cx="270" cy="414" rx="170" ry="16" fill="var(--earth)" opacity=".18"/>
+          <!-- bowl body -->
+          <path d="M70 280h380c0 76-82 132-190 132S70 356 70 280z" fill="url(#bw)"/>
+          <path d="M100 300c20 52 80 90 160 92" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="6" stroke-linecap="round"/>
+          <path d="M218 410h84l-6 12h-72z" fill="var(--clayd)"/>
+          <ellipse cx="260" cy="280" rx="190" ry="34" fill="var(--clayd)"/>
+          <ellipse cx="260" cy="284" rx="172" ry="26" fill="#3a2418" opacity=".55"/>
+          <!-- contents -->
+          <g>
+            <ellipse cx="205" cy="286" rx="26" ry="9" fill="var(--sand)"/>
+            <ellipse cx="300" cy="288" rx="30" ry="9" fill="var(--earth)"/>
+            <ellipse cx="250" cy="292" rx="20" ry="7" fill="var(--sage)"/>
+            <ellipse cx="338" cy="284" rx="14" ry="6" fill="var(--sand)"/>
+          </g>
+          <!-- what rises -->
+          <g class="float"><use href="#leaf" fill="var(--olive)" transform="translate(300 220) rotate(-40)"/></g>
+          <g class="float b"><ellipse cx="222" cy="200" rx="13" ry="9" fill="var(--sand)" stroke="var(--earth)" stroke-width="1.5"/></g>
+          <g class="float c"><use href="#leaf" fill="var(--sage)" stroke="var(--olive)" stroke-width="1.5" transform="translate(250 160) rotate(-120) scale(.8)"/></g>
+          <g class="float b"><circle cx="340" cy="150" r="6" fill="var(--clay)"/></g>
+          <g class="float"><circle cx="190" cy="120" r="4" fill="var(--earth)"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="band dark">
+    <div class="wrap two">
+      <div>
+        <h2>פילוסופיית הקערה</h2>
+        <p class="lede">לאורך החיים אנחנו ממלאים את הקערה שלנו בחוויות, זיכרונות, אמונות, רגשות, פחדים, ציפיות ודפוסים.</p>
+      </div>
+      <div>
+        <p>חלק מהדברים שבקערה משרתים אותנו, וחלקם כבר אינם מתאימים למי שאנחנו היום. לפעמים אנחנו מנסים להכניס לחיים שלנו דברים חדשים, בלי לפנות להם מקום.</p>
+        <p>אני מאמינה שלפני שממלאים את עצמנו מחדש, כדאי להתבונן במה שכבר נמצא בתוכנו, ולבחור מה אנחנו רוצים להמשיך לשאת ומה אנחנו מוכנים לשחרר.</p>
+        <a class="btn g" style="border-color:currentColor;color:inherit" href="#approach">לגישה הטיפולית שלי</a>
+      </div>
+    </div>
+    <div class="wrap"><figure class="verse "><p>״לֵב טָהוֹר בְּרָא לִי אֱלֹהִים, וְרוּחַ נָכוֹן חַדֵּשׁ בְּקִרְבִּי״</p><cite>תהילים נ״א, י״ב</cite></figure></div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>איך אפשר לצאת לדרך יחד</h2>
+      <div class="grid" style="margin-top:28px">
+        <article class="card"><span class="tag">אחד על אחד</span><h3>ליווי אישי</h3><p>מפגשים של 60 דקות ברעננה ובעמק חפר. נשימה, פרחי באך, הילינג והכוונה, בהתאמה אלייך ואליך.</p><a class="more" href="#treatments">לטיפולים האישיים</a></article>
+        <article class="card"><span class="tag">בקבוצה</span><h3>סדנאות וריטריטים</h3><p>מסעות נשימה, טקסי קקאו, כתיבה אינטואיטיבית ומעגלי שיתוף, במרחבים טבעיים.</p><a class="more" href="#workshops">לאירועים הקרובים</a></article>
+        <article class="card"><span class="tag">ריטריט הדגל</span><h3>לרוקן ולמלא</h3><p>יום שלם בטבע: טקס קקאו, מסע נשימה, כתיבה אינטואיטיבית, מעגל וארוחה מזינה.</p><a class="more" href="#event-retreat">לפרטים והרשמה</a></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" style="background:var(--sage2)">
+    <div class="wrap two">
+      <div>
+        <h2>מכתב מהקערה</h2>
+        <p>פעם בחודש אני שולחת מכתב קצר: מחשבה, תרגול נשימה קטן, וצמח אחד שכדאי להכיר. וגם עדכון ראשון על סדנאות וריטריטים לפני שהם מתמלאים.</p>
+      </div>
+      <form data-form="news" novalidate>
+        <label>שם<input id="n-name" name="name" autocomplete="given-name"></label>
+        <label>אימייל<input id="n-mail" name="email" type="email" autocomplete="email" required></label>
+        <label class="chk"><input type="checkbox" id="n-ok" required> אני מאשר/ת לקבל עדכונים ותוכן במייל. אפשר להסיר בכל עת.</label>
+        <button class="btn p" type="submit">להצטרף לרשימה</button>
+        <div class="ok" role="status"></div>
+      </form>
+    </div>
+  </div>
+  <div class="band"><div class="wrap"><figure class="verse "><p>״כַּמַּיִם הַפָּנִים לַפָּנִים, כֵּן לֵב הָאָדָם לָאָדָם״</p><cite>משלי כ״ז, י״ט</cite></figure></div></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="p-about" data-title="אודות | דנה רווח">
+  <div class="band">
+    <div class="wrap two" style="align-items:center">
+      <div>
+        <h1 style="font-size:clamp(38px,5vw,60px)">נעים להכיר, אני דנה</h1>
+        <p class="lede">אני מגיעה מתוך חיבור עמוק לעולמות הגוף, הנפש והרוח. האתר הזה הוא אני, והוא נכתב כאילו אנחנו כבר יושבים יחד.</p>
+        <p>יש לי רקע אקדמי בפסיכולוגיה, אני סטודנטית בשנה השנייה ללימודי נטורופתיה, ומזה כמה שנים אני מנחה סדנאות ריברסינג. בעבודתי אני משלבת כלים מעולמות הנשימה, פרחי הבאך, ההילינג, ההכוונה הרוחנית וההתפתחות האישית, בהתאם להכשרתי.</p>
+        <p>הפסיכולוגיה נתנה לי שפה להבין איך אנחנו חושבים ומרגישים. הנשימה לימדה אותי מה הגוף יודע עוד לפני שהמילים מגיעות. הטבע מזכיר לי, כל יום מחדש, שצמיחה קורית בקצב שלה.</p>
+      </div>
+      <div class="photo">כאן תבוא תמונה שלך בטבע<br>(אור טבעי, בלי קליניקה)</div>
+    </div>
+  </div>
+
+  <div class="band" style="background:var(--sage2)">
+    <div class="wrap two">
+      <div>
+        <h2>למה בחרתי בדרך הזו</h2>
+        <div class="box" style="border-style:dashed">
+          <p class="note" style="margin:0">כאן ייכנס הסיפור האישי שלך, במילים שלך: הרגע שבו הבנת שזו הדרך, מה הביא אותך לנשימה, ולמה בחרת ללוות אחרים. כדאי שיהיה בו רגע אחד אמיתי ולא רק קורות חיים.</p>
+        </div>
+      </div>
+      <div>
+        <h2>מה אני מאמינה</h2>
+        <p>לכל אדם יש איכויות ייחודיות, יכולות, מתנות ופוטנציאל. לאורך החיים אנחנו צוברים חוויות, אמונות, פחדים ודפוסי התנהגות, שלעיתים מרחיקים אותנו מעצמנו.</p>
+        <p>אני רואה בתהליך הטיפולי הזדמנות להכיר את עצמנו מחדש, להבין מה מנהל אותנו וליצור מרחב לשינוי. לא מתוך הבטחה לריפוי, אלא מתוך סקרנות, הקשבה ואמון ביכולת שלך.</p>
+        <figure class="verse s in"><p>״נַחְפְּשָׂה דְרָכֵינוּ וְנַחְקֹרָה״</p><cite>איכה ג׳, מ׳</cite></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>הדרך המקצועית שלי</h2>
+      <div class="creds" style="margin-top:24px">
+        <div class="card"><h3>הכשרות שהשלמתי</h3><ul><li>רקע אקדמי בפסיכולוגיה</li><li>הנחיית ריברסינג (נשימה מעגלית), מזה כמה שנים</li><li>פרחי באך, הילינג והכוונה רוחנית</li></ul><p class="note" style="margin-top:12px">שמות המוסדות ושנות ההכשרה יתווספו כאן.</p></div>
+        <div class="card"><h3>לומדת עכשיו</h3><ul><li>נטורופתיה, שנה שנייה מתוך תוכנית הלימודים</li></ul><p class="note" style="margin-top:12px">הידע מהלימודים מעשיר את ההתבוננות שלי בגוף, בתזונה ובצמחי מרפא. עד לסיום ההסמכה אינני מעניקה טיפול נטורופתי.</p><figure class="verse s in"><p>״וְעָלֵהוּ לִתְרוּפָה״</p><cite>יחזקאל מ״ז, י״ב</cite></figure></div>
+        <div class="photo" style="min-height:240px;border-radius:18px">מקום לתמונה נוספת: ידיים, צמחים, כלי חרס</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="page" id="p-approach" data-title="הגישה שלי | דנה רווח">
+  <div class="band" style="background:var(--sage)">
+    <div class="wrap two" style="align-items:end">
+      <h1 style="font-size:clamp(38px,5vw,60px);margin:0">גוף, נפש ורוח הם מכלול אחד</h1>
+      <p class="lede" style="color:var(--ink);margin:0">כשאדם מגיע אליי עם קושי, אני לא מסתכלת רק על הקושי עצמו. אני רוצה להבין מה עומד מאחוריו.</p>
+    </div>
+    <div class="wrap"><figure class="verse "><p>״מַיִם עֲמֻקִּים עֵצָה בְלֶב אִישׁ, וְאִישׁ תְּבוּנָה יִדְלֶנָּה״</p><cite>משלי כ׳, ה׳</cite></figure></div>
+  </div>
+
+  <div class="band">
+    <div class="wrap two">
+      <div>
+        <h2>לפרק כדי להבין</h2>
+        <p>הגישה שלי מבוססת על לקיחת בעיה ופירוקה לכמה גורמים: להתבונן בכל אחד מהם ובקשרים ביניהם, עד שאפשר לזהות את מה שמעכב.</p>
+        <p>אין דרך טיפולית אחת שמתאימה לכולם. כל אדם מגיע עם סיפור אחר, ולכן גם הדרך מותאמת אליו.</p>
+        <p>המטרה שלי היא לא רק להקל על הקושי של עכשיו, אלא לאפשר לך להבין את עצמך, לזהות את מה שמעכב, ולפתח כלים שילוו אותך גם כשתמשיכו בדרך לבד.</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:12px">השאלות שאני שואלת</h3>
+        <ul class="qs">
+          <li>מה את/ה חווה כרגע?</li>
+          <li>אילו דפוסים חוזרים בחייך?</li>
+          <li>אילו אמונות מנהלות אותך?</li>
+          <li>אילו פחדים מונעים ממך להתקדם?</li>
+          <li>איך הגוף שלך מגיב לחוויות החיים?</li>
+          <li>אילו משאבים פנימיים וחיצוניים עומדים לרשותך?</li>
+          <li>מה את/ה ממשיך/ה להחזיק שכבר לא משרת?</li>
+          <li>מה את/ה צריך/ה כדי לאפשר לעצמך שינוי?</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="band dark">
+    <div class="wrap two" style="align-items:center">
+      <div>
+        <h2>הקערה</h2>
+        <p>לאורך החיים אנחנו ממלאים את הקערה שלנו בחוויות, זיכרונות, אמונות, רגשות, פחדים, ציפיות ודפוסים. חלקם משרתים אותנו, וחלקם כבר לא מתאימים למי שאנחנו היום.</p>
+        <p>לפעמים אנחנו מנסים להכניס דברים חדשים בלי לפנות להם מקום. לפני שממלאים מחדש, כדאי להתבונן במה שכבר בפנים, ולבחור: מה ממשיכים לשאת, ומה מוכנים לשחרר.</p>
+      </div>
+      <svg viewBox="0 0 460 300" role="img" aria-label="קערה: חלק מהתכולה נשאר בפנים וחלק משתחרר החוצה">
+        <ellipse cx="230" cy="276" rx="150" ry="12" fill="#000" opacity=".15"/>
+        <path d="M60 150h340c0 70-74 120-170 120S60 220 60 150z" fill="var(--clay)"/>
+        <ellipse cx="230" cy="150" rx="170" ry="30" fill="var(--clayd)"/>
+        <ellipse cx="230" cy="154" rx="154" ry="22" fill="#3a2418" opacity=".6"/>
+        <g font-family="Assistant,sans-serif" font-size="15" text-anchor="middle">
+          <g fill="var(--sand)"><rect x="110" y="138" width="70" height="26" rx="13"/><rect x="190" y="142" width="80" height="26" rx="13"/><rect x="280" y="138" width="66" height="26" rx="13"/></g>
+          <g fill="#2d2c22"><text x="145" y="156">משאבים</text><text x="230" y="160">זיכרונות</text><text x="313" y="156">ערכים</text></g>
+          <g fill="none" stroke="currentColor" stroke-dasharray="3 5" opacity=".6"><path d="M160 120C150 90 120 70 90 56"/><path d="M300 118c14-30 40-50 76-60"/><path d="M232 118V40"/></g>
+          <g fill="none" stroke="currentColor" opacity=".8"><rect x="34" y="28" width="110" height="28" rx="14"/><rect x="176" y="12" width="112" height="28" rx="14"/><rect x="330" y="30" width="100" height="28" rx="14"/></g>
+          <g fill="currentColor"><text x="89" y="47">פחד ישן</text><text x="232" y="31">אמונה מגבילה</text><text x="380" y="49">דפוס חוזר</text></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>חמישה שלבים בדרך</h2>
+      <p class="lede">זו הדרך שבה אני מלווה, כפי שהתגבשה מתוך העבודה שלי, ולא שיטה טיפולית מוכרת. השלבים אינם בהכרח ליניאריים. לפעמים חוזרים להתבונן, לפעמים שחרור מוביל לזיהוי חדש. התהליך מותאם לכל אדם.</p>
+      <div class="stages" style="margin-top:20px">
+        <svg viewBox="0 0 400 400" role="img" aria-label="חמשת השלבים על מעגל: התבוננות, פירוק, זיהוי, שחרור, הטמעה">
+          <circle cx="200" cy="200" r="130" fill="none" stroke="var(--line)" stroke-width="2"/>
+          <circle cx="200" cy="200" r="130" fill="none" stroke="var(--olive)" stroke-width="2" stroke-dasharray="6 10" opacity=".7"/>
+          <path d="M140 230h120c0 30-27 52-60 52s-60-22-60-52z" fill="var(--clay)"/>
+          <ellipse cx="200" cy="230" rx="62" ry="10" fill="var(--clayd)"/>
+          <g id="st"></g>
+        </svg>
+        <ol>
+          <li><i></i><div><h3>התבוננות</h3><p>היכרות איתך, עם סיפור חייך ועם הקושי שאיתו הגעת.</p></div></li>
+          <li><i></i><div><h3>פירוק</h3><p>מתבוננים בגורמים השונים שמרכיבים את הקושי: הגופני, הרגשי, המחשבתי והסביבתי.</p></div></li>
+          <li><i></i><div><h3>זיהוי</h3><p>מבינים את הדפוסים, האמונות והגורמים האפשריים שמעכבים אותך.</p></div></li>
+          <li><i></i><div><h3>שחרור</h3><p>יוצרים מרחב לעיבוד רגשי, להרפיה ולבחינה מחודשת של דפוסים שכבר לא משרתים.</p></div></li>
+          <li><i></i><div><h3>הטמעה</h3><p>מחזקים את המשאבים האישיים ובונים כלים והרגלים שתומכים בשינוי ביומיום.</p></div></li>
+        </ol>
+      </div>
+      <div class="btns"><a class="btn p" data-wa href="#">לקביעת מפגש אישי</a><a class="btn g" href="#treatments">הכלים שאני משלבת</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TREATMENTS ============ -->
+<section class="page" id="p-treatments" data-title="טיפולים אישיים | דנה רווח">
+  <div class="band" style="background:var(--sage)">
+    <div class="wrap two" style="align-items:end">
+      <div>
+        <h1 style="font-size:clamp(38px,5vw,60px)">ליווי אישי</h1>
+        <p class="lede" style="color:var(--ink)">מפגש אחד על אחד, שבו אנחנו מתבוננים יחד במה שנמצא בקערה שלך, ובוחרים את הכלים שמתאימים לך עכשיו.</p>
+      </div>
+      <div>
+        <div class="facts">
+          <div><b>60 דקות</b><span>משך מפגש</span></div>
+          <div><b>350 ₪</b><span>עלות מפגש</span></div>
+          <div><b>רעננה</b><span>ועמק חפר</span></div>
+        </div>
+        <a class="btn p" data-wa href="#">לתיאום מפגש בוואטסאפ</a>
+      </div>
+    </div>
+    <div class="wrap"><figure class="verse s"><p>״הָרֹפֵא לִשְׁבוּרֵי לֵב, וּמְחַבֵּשׁ לְעַצְּבוֹתָם״</p><cite>תהילים קמ״ז, ג׳</cite></figure></div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <h2>הכלים שאני משלבת</h2>
+      <div class="tools" style="margin-top:18px">
+        <article><h3>ריברסינג: נשימה מעגלית</h3><p>נשימה רציפה ומחוברת, בלי הפסקה בין השאיפה לנשיפה. הנשימה מאפשרת לגוף לפגוש תחושות ורגשות שלא תמיד יש להם מילים, ולשחרר בקצב שלו. זה הכלי שאני מלווה הכי הרבה שנים.</p><figure class="verse s in"><p>״רוּחַ אֵל עָשָׂתְנִי, וְנִשְׁמַת שַׁדַּי תְּחַיֵּנִי״</p><cite>איוב ל״ג, ד׳</cite></figure></article>
+        <article><h3>פרחי באך</h3><p>תמציות פרחים עדינות שנבחרות יחד, לפי המצב הרגשי שעולה במפגש. דרך שקטה ללוות תהליך גם בין המפגשים.</p></article>
+        <article><h3>הילינג</h3><p>עבודה עדינה עם הגוף ועם תחושת האנרגיה, ליצירת הרפיה, נוכחות ומרחב פנימי.</p></article>
+        <article><h3>הכוונה רוחנית</h3><p>שיחה על משמעות, על הקשבה פנימית ועל הדרך שלך. רוחניות שמחוברת לחיים עצמם, לא מנותקת מהם.</p></article>
+        <article><h3>התפתחות אישית והתבוננות פנימית</h3><p>שאלות, כתיבה ותרגולים קטנים ליומיום, כדי שהשינוי לא יישאר בחדר אלא ילווה אותך הביתה.</p></article>
+        <article><h3>מבט מעולם הנטורופתיה</h3><p>כסטודנטית לנטורופתיה בשנה השנייה, אני מביאה לשיחה סקרנות לגבי תזונה, שינה, צמחים והרגלי חיים. זו התבוננות, לא טיפול נטורופתי, עד שאסיים את ההסמכה.</p><figure class="verse s in"><p>״וְעָלֵהוּ לִתְרוּפָה״</p><cite>יחזקאל מ״ז, י״ב</cite></figure></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" style="background:var(--sage2)">
+    <div class="wrap two">
+      <div>
+        <h2>איך זה עובד</h2>
+        <ul class="flow">
+          <li>כותבים לי בוואטסאפ, ואני חוזרת לתאם שיחה קצרה ומועד.</li>
+          <li>לפני המפגש הראשון אשלח שאלון היכרות קצר, בנפרד ובצורה מאובטחת.</li>
+          <li>במפגש הראשון אנחנו מתבוננים בסיפור ובקושי, ובוחרים יחד את הכיוון.</li>
+          <li>מספר המפגשים והקצב נקבעים לפי מה שנכון לך.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>קליניקות</h2>
+        <p><strong>רעננה</strong>. הכתובת המדויקת נשלחת עם אישור התור.</p>
+        <p><strong>עמק חפר</strong>. מרחב שקט בטבע. הכתובת נשלחת עם אישור התור.</p>
+        <p class="disc">הליווי שלי אינו תחליף לאבחון או לטיפול רפואי או פסיכיאטרי. אם את/ה מטופל/ת או נוטל/ת תרופות, ספר/י לי על כך לפני המפגש.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORKSHOPS ============ -->
+<section class="page" id="p-workshops" data-title="סדנאות וריטריטים | דנה רווח">
+  <div class="band" style="background:var(--sage)">
+    <div class="wrap two" style="align-items:end">
+      <h1 style="font-size:clamp(38px,5vw,60px);margin:0">לנשום, להתבונן, להתכנס</h1>
+      <p class="lede" style="color:var(--ink);margin:0">חוויות קבוצתיות שמשלבות גוף, נפש ורוח, ברוב המקרים בטבע, עם מקום לכל אחת ואחד בקצב שלו.</p>
+    </div>
+    <div class="wrap"><figure class="verse "><p>״לַכֹּל זְמָן, וְעֵת לְכָל חֵפֶץ תַּחַת הַשָּׁמָיִם״</p><cite>קהלת ג׳, א׳</cite></figure></div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <h2>אירועים קרובים</h2>
+      <p class="note">תאריכים, מחירים ומספר מקומות לדוגמה.</p>
+      <div id="evList"></div>
+    </div>
+  </div>
+  <div class="band" style="background:var(--sage2)">
+    <div class="wrap">
+      <h2>סוגי המפגשים</h2>
+      <div class="grid" style="margin-top:24px">
+        <article class="card"><h3>סדנאות ריברסינג קבוצתיות</h3><p>מסע נשימה מונחה בקבוצה קטנה, עם הכנה, ליווי צמוד ושיתוף בסוף.</p></article>
+        <article class="card"><h3>ריטריטים לנשים</h3><p>יום או סוף שבוע של התכנסות, נשימה, כתיבה ואוכל מזין.</p></article>
+        <article class="card"><h3>טקסי קקאו</h3><p>קקאו טקסי, הצבת כוונה ומעגל. רגע להאט ולהקשיב פנימה.</p></article>
+        <article class="card"><h3>מדיטציה וכתיבה אינטואיטיבית</h3><p>לכתוב בלי לתכנן, ולגלות מה ידענו בלי לדעת שאנחנו יודעים.</p></article>
+        <article class="card"><h3>סדנאות פרטיות לקבוצות</h3><p>לחברות, לצוותים ולמשפחות. אנחנו בונים יחד את המפגש.</p></article>
+        <article class="card"><h3>נשימה, טבע ותזונה</h3><p>מפגשים שמחברים את הנשימה לאדמה ולצלחת.</p></article>
+      </div>
+      <div class="btns"><a class="btn g" data-wa href="#">לסדנה פרטית לקבוצה</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENT (single) ============ -->
+<section class="page" id="p-event" data-title="אירוע | דנה רווח">
+  <div class="band" style="background:var(--sage)">
+    <div class="wrap">
+      <a href="#workshops">חזרה לכל האירועים</a>
+      <h1 id="evTitle" style="font-size:clamp(36px,5vw,58px);margin-top:12px"></h1>
+      <p class="lede" id="evSub" style="color:var(--ink)"></p>
+      <div class="facts" id="evFacts"></div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap two">
+      <div>
+        <h2>על החוויה</h2>
+        <div id="evBody"></div>
+        <h3 style="margin-top:28px">מה יהיה שם</h3>
+        <ul class="flow" id="evFlow"></ul>
+        <div id="evVerse"></div>
+        <h3 style="margin-top:28px">למי זה מתאים</h3>
+        <p id="evFit"></p>
+        <p class="disc">ההשתתפות אינה מתאימה בתקופת היריון, במצבי לב, יתר לחץ דם לא מאוזן, אפילפסיה או מצב נפשי חריף, אלא בתיאום מראש. לאחר ההרשמה יישלח שאלון בריאות קצר, שנשמר בנפרד מרשימת התפוצה.</p>
+      </div>
+      <div class="box" style="align-self:start;position:sticky;top:96px">
+        <h2 style="font-size:30px">הרשמה</h2>
+        <p class="seats" id="evSeats"></p>
+        <form data-form="reg" novalidate>
+          <label>שם מלא<input id="r-name" autocomplete="name" required></label>
+          <label>טלפון<input id="r-phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>אימייל<input id="r-mail" type="email" autocomplete="email" required></label>
+          <label class="chk"><input type="checkbox" id="r-terms" required> קראתי ואני מסכים/ה ל<a href="#terms">תנאי השימוש והביטול</a></label>
+          <label class="chk"><input type="checkbox" id="r-news"> אשמח לקבל עדכונים על אירועים הבאים (לא חובה)</label>
+          <button class="btn c" type="submit">להמשך לתשלום</button>
+          <div class="ok" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL ============ -->
+<section class="page" id="p-journal" data-title="ידע והשראה | דנה רווח">
+  <div class="band">
+    <div class="wrap">
+      <h1 style="font-size:clamp(38px,5vw,60px)">ידע והשראה</h1>
+      <p class="lede">מחשבות, ידע ותובנות מהדרך: מהספרים, מהקליניקה, מהגינה ומהנשימה. נושאים לדוגמה.</p>
+      <div class="chips" id="chips" role="group" aria-label="סינון לפי נושא"></div>
+      <div class="mag" id="mag"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOP ============ -->
+<section class="page" id="p-shop" data-title="חנות | דנה רווח">
+  <div class="band" style="background:var(--sage)">
+    <div class="wrap two" style="align-items:end">
+      <h1 style="font-size:clamp(38px,5vw,60px);margin:0">בקרוב: לקחת את התרגול הביתה</h1>
+      <p class="lede" style="color:var(--ink);margin:0">אני מכינה כלים דיגיטליים שילוו אותך בין המפגשים. אפשר להירשם ולשמוע ראשונים.</p>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="grid">
+        <article class="card"><span class="tag">אודיו</span><h3>מדיטציות מוקלטות</h3><p>הנחיות קוליות קצרות לבוקר, לערב ולרגעים של עומס.</p></article>
+        <article class="card"><span class="tag">אודיו</span><h3>תרגולי נשימה עדינים</h3><p>תרגולים בטוחים לבית, שאינם ריברסינג מלא.</p></article>
+        <article class="card"><span class="tag">להדפסה</span><h3>יומני התפתחות אישית</h3><p>שאלות, דפי כתיבה ומעקב אחרי מה שנכנס ויוצא מהקערה.</p></article>
+        <article class="card"><span class="tag">PDF</span><h3>מדריכים דיגיטליים</h3><p>צמחי מרפא, תזונה עונתית ונשימה מודעת.</p></article>
+        <article class="card"><span class="tag">וידאו</span><h3>סדנאות מוקלטות</h3><p>לצפות בקצב שלך, עם חוברת ליווי.</p></article>
+        <article class="card"><span class="tag">מתנה</span><h3>כרטיסי מתנה</h3><p>לטיפול אישי או לריטריט, לשלוח למישהי שחשובה לך.</p></article>
+      </div>
+      <div class="btns"><a class="btn p" href="#home" data-to="news">לרשימת התפוצה</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="p-contact" data-title="צור קשר | דנה רווח">
+  <div class="band">
+    <div class="wrap two">
+      <div>
+        <h1 style="font-size:clamp(38px,5vw,60px)">אשמח לשמוע ממך</h1>
+        <p class="lede">אפשר לכתוב לי בוואטסאפ, או להשאיר פרטים ואחזור אלייך בהקדם.</p>
+        <div class="btns" style="margin:0 0 28px"><a class="btn p" data-wa href="#">לכתוב לי בוואטסאפ</a><a class="btn g" href="https://www.instagram.com/" rel="noopener">אינסטגרם</a></div>
+        <h3>קליניקות</h3>
+        <p>רעננה<br>עמק חפר</p>
+        <p class="note">הכתובות המדויקות נשלחות עם אישור המפגש.</p>
+        <p class="note">אין לשתף כאן מידע רפואי. מידע כזה, אם יידרש, נאסף בנפרד ובצורה מאובטחת.</p>
+      </div>
+      <div class="box">
+        <form data-form="contact" novalidate>
+          <label>שם<input id="c-name" autocomplete="name" required></label>
+          <label>טלפון<input id="c-phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>מה מעניין אותך?
+            <select id="c-topic"><option>ליווי אישי</option><option>סדנה או ריטריט</option><option>סדנה פרטית לקבוצה</option><option>משהו אחר</option></select>
+          </label>
+          <label>כמה מילים (לא חובה)<textarea id="c-msg"></textarea></label>
+          <label class="chk"><input type="checkbox" id="c-ok" required> אני מסכים/ה ל<a href="#privacy">מדיניות הפרטיות</a></label>
+          <button class="btn p" type="submit">לשלוח</button>
+          <div class="ok" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEGAL ============ -->
+<section class="page" id="p-accessibility" data-title="הצהרת נגישות | דנה רווח">
+  <div class="band"><div class="wrap legal">
+    <h1 style="font-size:44px">הצהרת נגישות</h1>
+    <p class="note">טיוטה, לבדיקה מול יועץ נגישות לפני עלייה לאוויר.</p>
+    <p>חשוב לי שכל אחת ואחד יוכלו להשתמש באתר בנוחות. האתר נבנה בהתאם להנחיות WCAG 2.1 ברמה AA ולתקן הישראלי 5568.</p>
+    <h3>מה עשיתי</h3>
+    <ul><li>מבנה כותרות ברור ותמיכה מלאה בעברית מימין לשמאל.</li><li>ניווט מלא במקלדת, עם סימון מיקוד גלוי וקישור לדילוג לתוכן.</li><li>ניגודיות צבעים מספקת ותמיכה במצב כהה.</li><li>תיאור טקסטואלי לאיורים ולתמונות.</li><li>ביטול אנימציה למי שביקש זאת בהגדרות המכשיר.</li></ul>
+    <h3>פנייה בנושא נגישות</h3>
+    <p>נתקלת בבעיה? אשמח לדעת ולתקן. אפשר לפנות אליי בוואטסאפ או דרך עמוד צור קשר.</p>
+  </div></div>
+</section>
+<section class="page" id="p-privacy" data-title="מדיניות פרטיות | דנה רווח">
+  <div class="band"><div class="wrap legal">
+    <h1 style="font-size:44px">מדיניות פרטיות</h1>
+    <p class="note">טיוטה, לבדיקה משפטית לפני עלייה לאוויר.</p>
+    <p>הפרטיות שלך חשובה לי, במיוחד כשמדובר בתהליך אישי.</p>
+    <h3>איזה מידע נאסף</h3>
+    <p>שם, טלפון ואימייל שמסרת בטפסים, ופרטי הרשמה ותשלום לאירועים. פרטי אשראי מעובדים אצל ספק סליקה מאובטח ואינם נשמרים אצלי.</p>
+    <h3>הפרדה בין מידע שיווקי למידע רגיש</h3>
+    <p>רשימת התפוצה נשמרת בנפרד, ורק למי שבחר להצטרף אליה. שאלוני בריאות ומידע אישי מהמפגשים נשמרים בנפרד, במערכת מאובטחת, אינם משמשים לשיווק ואינם מועברים לאיש.</p>
+    <h3>הזכויות שלך</h3>
+    <p>אפשר לבקש לעיין במידע, לתקן אותו או למחוק אותו, ולהסיר את עצמך מרשימת התפוצה בכל עת.</p>
+  </div></div>
+</section>
+<section class="page" id="p-terms" data-title="תנאי שימוש וביטול | דנה רווח">
+  <div class="band"><div class="wrap legal">
+    <h1 style="font-size:44px">תנאי שימוש וביטול</h1>
+    <p class="note">טיוטה, לבדיקה משפטית לפני עלייה לאוויר. המועדים להלן הם הצעה.</p>
+    <h3>מפגשים אישיים</h3>
+    <p>ביטול או שינוי מועד עד 24 שעות לפני המפגש ללא חיוב. ביטול מאוחר יותר יחויב במלוא עלות המפגש.</p>
+    <h3>סדנאות וריטריטים</h3>
+    <p>ביטול עד 14 יום לפני האירוע: החזר מלא בניכוי דמי טיפול. בין 14 ל-7 ימים: החזר של 50% או זיכוי לאירוע אחר. פחות מ-7 ימים: אין החזר, אך אפשר להעביר את המקום למישהו אחר. ביטול עסקה בהתאם לחוק הגנת הצרכן.</p>
+    <h3>אחריות</h3>
+    <p>התכנים באתר, הליווי והסדנאות אינם מהווים ייעוץ, אבחון או טיפול רפואי, ואינם תחליף להם.</p>
+  </div></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="cols">
+    <div><h3 style="font-size:26px">דנה רווח</h3><p>גוף, נפש ורוח. ליווי אישי, סדנאות וריטריטים ברעננה ובעמק חפר.</p></div>
+    <div><h3>במרחב</h3><ul><li><a href="#about">אודות</a></li><li><a href="#approach">הגישה שלי</a></li><li><a href="#treatments">טיפולים אישיים</a></li><li><a href="#workshops">סדנאות וריטריטים</a></li></ul></div>
+    <div><h3>עוד</h3><ul><li><a href="#contact">צור קשר</a></li><li><a href="#journal">ידע והשראה (שלב ב׳)</a></li><li><a href="#shop">חנות (שלב ב׳)</a></li></ul></div>
+    <div><h3>להתחבר</h3><ul><li><a data-wa href="#">וואטסאפ</a></li><li><a href="https://www.instagram.com/" rel="noopener">אינסטגרם</a></li></ul></div>
+  </div>
+  <div class="fine"><span>© <span id="yr"></span> דנה רווח</span><span><a href="#accessibility">הצהרת נגישות</a> · <a href="#privacy">מדיניות פרטיות</a> · <a href="#terms">תנאי שימוש וביטול</a></span></div>
+</footer>
+
+<a class="wa" data-wa href="#" aria-label="לכתוב לדנה בוואטסאפ">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9.9 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+{
+const WA = "972500000000"; // מספר לדוגמה – להחליף במספר האמיתי
+const waText = encodeURIComponent("היי דנה, הגעתי מהאתר ואשמח לתאם מפגש");
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = `https://wa.me/${WA}?text=${waText}`; a.rel = "noopener"; });
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+const events = [
+  {id:"event-retreat", type:"ריטריט לנשים", title:"לרוקן ולמלא: ריטריט יום בטבע", date:"15.1", day:"שישי", year:"2027", time:"09:00–17:00", place:"עמק חפר", price:"680 ₪", total:14, taken:9,
+   sub:"יום שלם של התכנסות, נשימה וכתיבה, כדי להתבונן במה שבקערה ולבחור מה ממשיכים לשאת.",
+   body:["הריטריט הזה הוא הלב של מה שאני עושה. יום אחד, מחוץ לשגרה, במרחב טבעי ושקט, שבו אפשר לעצור ולהקשיב.","נתחיל בטקס קקאו ובהצבת כוונה, נצא למסע נשימה מונחה, ניתן למילים לצאת בכתיבה אינטואיטיבית, ונסיים במעגל ובארוחה מזינה."],
+   flow:["התכנסות במרחב טבעי","טקס קקאו והצבת כוונה","מסע נשימה מונחה","התבוננות וכתיבה אינטואיטיבית","מעגל שיתוף","ארוחה טבעית, בריאה ומזינה"],
+   v:["לַכֹּל זְמָן, וְעֵת לְכָל חֵפֶץ תַּחַת הַשָּׁמָיִם","קהלת ג׳, א׳"],
+   fit:"לנשים שמרגישות שמשהו מבקש להשתנות, גם בלי ניסיון קודם בנשימה או במדיטציה. כדאי להגיע בבגדים נוחים, עם שמיכה ומחברת."},
+  {id:"event-breath", type:"סדנת ריברסינג", title:"מסע נשימה מעגלית בקבוצה", date:"28.12", day:"שני", year:"2026", time:"19:30–22:30", place:"רעננה", price:"260 ₪", total:12, taken:4,
+   sub:"ערב של נשימה מחוברת, בקבוצה קטנה ובליווי צמוד.",
+   body:["נשימה מעגלית היא נשימה רציפה, בלי הפסקה בין שאיפה לנשיפה. בקבוצה היא מקבלת עוצמה מיוחדת: כל אחת ואחד בתוך התהליך שלו, אבל לא לבד.","נתחיל בהכנה והסבר, נשכב לנשימה מונחית עם מוזיקה, ונסיים בשיתוף ובכתיבה קצרה."],
+   flow:["היכרות והכנה","הסבר על הנשימה ועל מה שעשוי לעלות","מסע נשימה מונחה","מנוחה ואינטגרציה","שיתוף קצר"],
+   v:["רוּחַ אֵל עָשָׂתְנִי, וְנִשְׁמַת שַׁדַּי תְּחַיֵּנִי","איוב ל״ג, ד׳"],
+   fit:"למי שרוצה להכיר את הריברסינג או להעמיק בו. לא נדרש ניסיון קודם."},
+  {id:"event-cacao", type:"טקס קקאו", title:"קקאו, כוונה וכתיבה", date:"5.2", day:"שישי", year:"2027", time:"10:00–13:00", place:"עמק חפר", price:"220 ₪", total:16, taken:14,
+   sub:"בוקר רך של קקאו טקסי, מדיטציה וכתיבה אינטואיטיבית.",
+   body:["קקאו טקסי מחמם ופותח את הלב. נשתה אותו לאט, נציב כוונה, ונכתוב מתוך מה שעולה.","זה מפגש עדין, שמתאים גם כפתיחה למי שלא השתתף בסדנה בעבר."],
+   flow:["התכנסות ומעגל","טקס קקאו והצבת כוונה","מדיטציה מונחית","כתיבה אינטואיטיבית","שיתוף וסגירה"],
+   v:["לֵב טָהוֹר בְּרָא לִי אֱלֹהִים, וְרוּחַ נָכוֹן חַדֵּשׁ בְּקִרְבִּי","תהילים נ״א, י״ב"],
+   fit:"לכל מי שרוצה בוקר של האטה. מי שנוטל תרופות נוגדות דיכאון או סובל מלחץ דם גבוה מתבקש להתייעץ איתי לפני ההרשמה."}
+];
+const left = e => e.total - e.taken;
+const seatTxt = e => left(e) <= 0 ? "ההרשמה מלאה, אפשר להצטרף לרשימת המתנה" : `נותרו ${left(e)} מקומות מתוך ${e.total}`;
+document.getElementById("evList").innerHTML = events.map(e => `
+  <article class="ev">
+    <div class="d">${e.date}<small>יום ${e.day} · ${e.time}</small></div>
+    <div><span class="tag">${e.type} · ${e.place}</span><h3>${e.title}</h3><p>${e.sub}</p></div>
+    <div><p class="seats ${left(e)<=3?"low":""}">${seatTxt(e)}</p><p style="margin:6px 0 10px;font-weight:600;white-space:nowrap">${e.price}</p><a class="btn p" href="#${e.id}">לפרטים והרשמה</a></div>
+  </article>`).join("");
+
+function showEvent(e){
+  document.getElementById("evTitle").textContent = e.title;
+  document.getElementById("evSub").textContent = e.sub;
+  document.getElementById("evFacts").innerHTML = [[`${e.date}.${e.year}`,`יום ${e.day}`],[e.time,"שעות"],[e.place,"מיקום"],[e.price,"כולל ארוחה וחומרים"]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join("");
+  document.getElementById("evBody").innerHTML = e.body.map(p=>`<p>${p}</p>`).join("");
+  document.getElementById("evFlow").innerHTML = e.flow.map(f=>`<li>${f}</li>`).join("");
+  document.getElementById("evFit").textContent = e.fit;
+  document.getElementById("evVerse").innerHTML = `<figure class="verse s in"><p>״${e.v[0]}״</p><cite>${e.v[1]}</cite></figure>`;
+  const s = document.getElementById("evSeats");
+  s.textContent = seatTxt(e); s.className = "seats" + (left(e)<=3 ? " low" : "");
+  document.querySelector('[data-form=reg] button').textContent = left(e) > 0 ? "להמשך לתשלום" : "לרשימת המתנה";
+}
+
+const posts = [
+  {c:"נשימה מודעת", t:"מה קורה בגוף כשאנחנו עוצרים את הנשימה", x:"רובנו עוצרים נשימה עשרות פעמים ביום בלי לשים לב: מול מייל, בפקק, לפני שיחה קשה. על הקשר בין הנשימה לתחושת הביטחון, ותרגול אחד של שלוש דקות.", big:true},
+  {c:"צמחי מרפא", t:"מליסה: הצמח שמרגיע את הבטן ואת הלב", x:"על צמח אחד שגדל אצלי בגינה, ולמה אני מכינה ממנו חליטה בערבים."},
+  {c:"פסיכולוגיה", t:"דפוסים לא נוצרים סתם", x:"כל דפוס היה פעם פתרון. להבין את זה הוא הצעד הראשון לשחרר אותו בעדינות."},
+  {c:"נטורופתיה", t:"מה אני לומדת בשנה השנייה", x:"יומן מהלימודים: על הגוף כמערכת שלמה, ועל מה שמפתיע אותי בכל שיעור."},
+  {c:"תזונה", t:"צלחת של חורף", x:"שורשים, קטניות ותבלינים מחממים. על אכילה עונתית כמעשה של הקשבה."},
+  {c:"גוף ונפש", t:"איפה את מחזיקה את זה?", x:"כתפיים, לסת, בטן. תרגיל קצר למיפוי המקומות שבהם הגוף שומר את מה שלא נאמר."},
+  {c:"התפתחות אישית", t:"מה נכנס לקערה השנה", x:"שאלות לכתיבה לקראת שנה חדשה: מה לשאת, מה לשחרר, ולמה לפנות מקום."},
+  {c:"רוחניות", t:"רוחניות עם רגליים על האדמה", x:"למה בעיניי רוחניות אמיתית נמדדת ביומיום, בשיחה עם הילדים ובתור בסופר."},
+  {c:"חיבור לטבע", t:"ללכת יחפה בעמק", x:"על הליכה איטית, על אדמה רטובה אחרי גשם, ועל מה שהטבע מלמד על קצב."}
+];
+const cats = ["הכול", ...new Set(posts.map(p=>p.c))];
+let cat = "הכול";
+const art = (i) => {
+  const s = (i*7919)%97; const r = n => (s*n*16807)%100;
+  return `<svg viewBox="0 0 400 240" aria-hidden="true"><rect width="400" height="240" fill="var(--sage2)"/><circle cx="${280+r(3)%60}" cy="${60+r(5)%40}" r="${40+r(7)%30}" fill="var(--sand)"/><path d="M0 ${180+r(2)%30}C100 ${150+r(9)%40} 260 ${200+r(4)%20} 400 ${160+r(6)%30}V240H0z" fill="var(--sage)"/><g stroke="var(--olive)" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M${120+r(8)%80} 220C${130+r(8)%80} 160 ${150+r(3)%60} 110 ${190+r(5)%40} 60"/><path d="M${150+r(8)%60} 150c-20-10-40-10-56-4"/><path d="M${170+r(3)%40} 110c16-14 34-20 52-18"/></g><ellipse cx="${80+r(4)%40}" cy="206" rx="46" ry="10" fill="var(--clay)" opacity=".85"/></svg>`;
+};
+function renderMag(){
+  document.getElementById("chips").innerHTML = cats.map(c=>`<button type="button" aria-pressed="${c===cat}">${c}</button>`).join("");
+  document.getElementById("mag").innerHTML = posts.filter(p=>cat==="הכול"||p.c===cat).map((p,i)=>`
+    <article class="${p.big&&cat==="הכול"?"big":""}">${art(posts.indexOf(p)+1)}<div><span class="tag">${p.c}</span><h3>${p.t}</h3><p>${p.x}</p></div></article>`).join("");
+}
+document.getElementById("chips").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; cat = b.textContent; renderMag(); });
+renderMag();
+
+// five stages on the circle
+const names = ["התבוננות","פירוק","זיהוי","שחרור","הטמעה"];
+document.getElementById("st").innerHTML = names.map((n,i)=>{
+  const a = -Math.PI/2 + i*2*Math.PI/5, x = 200+130*Math.cos(a), y = 200+130*Math.sin(a);
+  const lx = 200+168*Math.cos(a), ly = 200+168*Math.sin(a)+6;
+  const hot = i===3;
+  return `<circle cx="${x}" cy="${y}" r="14" fill="${hot?"var(--clay)":"var(--paper)"}" stroke="${hot?"var(--clay)":"var(--olive)"}" stroke-width="2"/><text x="${lx}" y="${ly}" text-anchor="middle" font-family="Assistant,sans-serif" font-size="19" font-weight="600" fill="var(--ink)" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px">${n}</text>`;
+}).join("");
+
+// forms (prototype: nothing is sent)
+const msgs = {
+  news:"תודה! באתר החי תגיע עכשיו הודעת אישור למייל. בגרסת התצוגה הפרטים לא נשלחים.",
+  reg:"באתר החי תעבור/י מכאן לעמוד תשלום מאובטח, ואחרי התשלום יישלח אישור הרשמה אוטומטי במייל. בגרסת התצוגה ההרשמה לא נשלחת.",
+  contact:"תודה! באתר החי ההודעה תגיע אליי ואחזור אלייך. בגרסת התצוגה הפרטים לא נשלחים."
+};
+document.querySelectorAll("form[data-form]").forEach(f => f.addEventListener("submit", e => {
+  e.preventDefault();
+  const ok = f.querySelector(".ok");
+  const bad = [...f.querySelectorAll("[required]")].find(i => i.type==="checkbox" ? !i.checked : !i.value.trim() || (i.type==="email" && !i.checkValidity()));
+  if (bad) { ok.textContent = "נא למלא את כל השדות הנדרשים ולאשר את התנאים."; ok.classList.add("on"); bad.focus(); return; }
+  ok.textContent = msgs[f.dataset.form]; ok.classList.add("on");
+}));
+
+// router
+const nav = document.getElementById("nav"), mb = document.getElementById("menuBtn");
+mb.addEventListener("click", () => { const o = nav.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
+const pages = ["home","about","approach","treatments","workshops","journal","shop","contact","accessibility","privacy","terms"];
+function route(){
+  let h = location.hash.slice(1) || "home", id = h;
+  const ev = events.find(e => e.id === h);
+  if (ev) { id = "event"; showEvent(ev); }
+  else if (!pages.includes(h)) id = "home";
+  document.querySelectorAll(".page").forEach(p => p.classList.toggle("on", p.id === "p-"+id));
+  const cur = ev ? "workshops" : id;
+  document.querySelectorAll("nav a").forEach(a => a.removeAttribute("aria-current"));
+  document.querySelectorAll("nav a").forEach(a => { if (a.getAttribute("href")==="#"+cur) a.setAttribute("aria-current","page"); });
+  const pg = document.getElementById("p-"+id);
+  document.title = ev ? `${ev.title} | דנה רווח` : pg.dataset.title;
+  nav.classList.remove("open"); mb.setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange", route);
+document.querySelector('[data-to=news]').addEventListener("click", () => setTimeout(()=>document.getElementById("n-mail").scrollIntoView({block:"center"}), 30));
+route();
+}
+</script>
+</body>
+</html>
