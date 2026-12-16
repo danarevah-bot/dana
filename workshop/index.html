@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>יום נשימה, קקאו וקטורת</title>
+<meta name="claude:search" content="דף נחיתה בעברית לסדנת יום של הכנת קטורת, טקס קקאו ונשימת ריברסינג. מציג את מהלך היום, הסבר על ריברסינג, למי זה מתאים, פרטים, שאלות נפוצות וטופס הרשמה שנשלח בוואטסאפ. עיצוב חם בגווני קקאו עם איור של כוס מהבילה ועשן קטורת.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Secular+One&family=Assistant:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6efe6,#1b110d);--ink:light-dark(#2a1810,#f3e7da);--soft:light-dark(#6b5446,#c7b3a3);
+--cacao:#3b2219;--cacao2:#4e2e22;--on:#f6ead9;--sage:light-dark(#c9d3bd,#2c3427);--sageink:light-dark(#2a3323,#dbe5cf);
+--gold:#f2a541;--card:light-dark(#fffaf3,#26180f);--line:light-dark(#e3d4c3,#3e2a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Secular One",Assistant,sans-serif;font-weight:400;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding-block:clamp(44px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--cacao);color:var(--on);display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Secular One";font-weight:400;font-size:20px;margin-inline-end:auto}
+nav a{text-decoration:none;opacity:.85;font-weight:600}nav a:hover{opacity:1}
+nav .cta{background:var(--gold);color:var(--cacao);padding:8px 18px;border-radius:99px;opacity:1}
+@media(max-width:640px){nav .lnk{display:none}}
+.hero{background:var(--cacao);color:var(--on);padding-top:clamp(24px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(40px,6vw,88px)}
+.hero p{font-size:19px;color:#e3cfbb}
+.meta{display:flex;flex-wrap:wrap;gap:10px 24px;margin:6px 0 28px;font-weight:600}
+.meta span{border-bottom:2px solid var(--gold);padding-bottom:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:99px;background:var(--gold);color:var(--cacao);font:700 18px Assistant,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .txt{padding-bottom:0}.hero svg{max-width:440px;margin-inline:auto}}
+.sample{font-size:13px;opacity:.7;margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:36px}
+.step{border-top:4px solid var(--cacao2);padding-top:18px}
+:root .step:nth-child(2){border-color:var(--gold)}
+.step time{display:block;font-family:"Secular One";font-size:clamp(30px,4vw,40px);color:var(--soft);line-height:1}
+.step svg{width:64px;height:64px;margin:14px 0 6px;display:block}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.sage{background:var(--sage);color:var(--sageink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:10px 0 10px;border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);padding-inline-start:30px;position:relative}
+ul.tick li::before{content:"";position:absolute;inset-inline-start:4px;top:19px;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.55}
+ul.no li::before{border-radius:2px;transform:rotate(45deg);background:#c4512b;opacity:1}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.facts small{display:block;color:var(--soft);font-size:15px}
+.facts strong{font-family:"Secular One";font-weight:400;font-size:clamp(22px,2.6vw,30px);line-height:1.2}
+@media(max-width:860px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--soft)}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft)}
+.reg{background:var(--cacao);color:var(--on)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+form .full{grid-column:1/-1}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-weight:600}
+input,textarea,select{font:16px Assistant,sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1px solid #6d4a3a;background:#2c1912;color:var(--on)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{min-height:auto;width:22px;height:22px;margin-top:3px;accent-color:var(--gold)}
+#ok{display:none;background:#2c1912;border:1px solid var(--gold);border-radius:14px;padding:16px;margin-top:8px}
+footer{background:#24140e;color:#cdb8a6;padding:28px max(5vw,16px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media(prefers-reduced-motion:no-preference){.breath{animation:br 10s ease-in-out infinite;transform-origin:230px 250px}.smoke{animation:sm 6s ease-in-out infinite alternate}}
+@keyframes br{0%,100%{transform:scale(.92);opacity:.35}50%{transform:scale(1.06);opacity:.6}}
+@keyframes sm{to{transform:translateY(-8px)}}
+</style>
+</head>
+<body>
+<nav aria-label="ניווט ראשי">
+  <b>יום של נשימה</b>
+  <a class="lnk" href="#day">מהלך היום</a>
+  <a class="lnk" href="#rebirthing">מה זה ריברסינג</a>
+  <a class="lnk" href="#faq">שאלות</a>
+  <a class="cta" href="#register">להרשמה</a>
+</nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="txt">
+      <h1>יום אחד של קטורת, קקאו ונשימה שמחזירה אותך פנימה</h1>
+      <p>סדנת יום בקבוצה קטנה: מכינים קטורת בידיים, שותים קקאו טקסי בשקט, ונכנסים לתהליך נשימה מעגלית בליווי צמוד. לא צריך ניסיון קודם, רק סקרנות ונכונות להאט.</p>
+      <div class="meta"><span>שישי, 15 בינואר 2027</span><span>09:30–16:00</span><span>עד 12 משתתפים</span></div>
+      <a class="btn" href="#register">שמרו לי מקום</a>
+      <div class="sample">התאריך, המקום והמחיר בדף הם דוגמה. נחליף אותם בפרטים האמיתיים.</div>
+    </div>
+    <svg viewBox="0 0 460 460" role="img" aria-label="כוס קקאו מהבילה ולידה מקל קטורת שהעשן שלו מתפתל למעלה">
+      <defs>
+        <linearGradient id="cup" x1="0" x2="1"><stop offset="0" stop-color="#c98a5a"/><stop offset="1" stop-color="#8e5534"/></linearGradient>
+        <linearGradient id="drink" x1="0" x2="1"><stop offset="0" stop-color="#6b3a24"/><stop offset="1" stop-color="#4a2516"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#f2a541" stop-opacity=".55"/><stop offset="1" stop-color="#f2a541" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle class="breath" cx="230" cy="250" r="190" fill="url(#glow)"/>
+      <circle cx="230" cy="250" r="150" fill="none" stroke="#f2a541" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 10"/>
+      <!-- table -->
+      <path d="M0 400 Q230 372 460 400 L460 460 L0 460Z" fill="#2a1710"/>
+      <!-- incense holder -->
+      <ellipse cx="96" cy="398" rx="44" ry="10" fill="#1d0f0a"/>
+      <path d="M58 388 Q96 372 134 388 Q134 400 96 402 Q58 400 58 388Z" fill="#a9b39a"/>
+      <path d="M62 387 Q96 376 130 387" fill="none" stroke="#e6ecd9" stroke-width="2"/>
+      <line x1="96" y1="384" x2="132" y2="214" stroke="#7a3b1f" stroke-width="4" stroke-linecap="round"/>
+      <line x1="122" y1="262" x2="132" y2="214" stroke="#b35a2c" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="132" cy="213" r="4" fill="#f2a541"/>
+      <g class="smoke" fill="none" stroke="#e8d9c8" stroke-linecap="round" opacity=".75">
+        <path d="M132 206 C112 176 160 156 140 124 C122 96 168 80 150 44" stroke-width="3"/>
+        <path d="M136 186 C158 166 128 146 150 120" stroke-width="2" opacity=".6"/>
+      </g>
+      <!-- cup shadow -->
+      <ellipse cx="270" cy="404" rx="104" ry="14" fill="#1d0f0a"/>
+      <!-- handle -->
+      <path d="M352 300 C402 300 404 366 346 366" fill="none" stroke="#8e5534" stroke-width="16" stroke-linecap="round"/>
+      <path d="M352 300 C396 302 398 360 348 364" fill="none" stroke="#c98a5a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+      <!-- cup body -->
+      <path d="M176 270 L364 270 Q362 356 318 392 Q270 410 222 392 Q178 356 176 270Z" fill="url(#cup)"/>
+      <path d="M190 284 Q196 350 228 380" fill="none" stroke="#f0c39a" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+      <ellipse cx="270" cy="270" rx="94" ry="20" fill="#d99c6a"/>
+      <ellipse cx="270" cy="272" rx="82" ry="14" fill="url(#drink)"/>
+      <path d="M226 272 Q252 264 284 270" fill="none" stroke="#9c6040" stroke-width="3" stroke-linecap="round"/>
+      <!-- steam -->
+      <g class="smoke" fill="none" stroke="#f6ead9" stroke-width="4" stroke-linecap="round" opacity=".5">
+        <path d="M244 244 C228 220 260 206 244 180"/>
+        <path d="M290 240 C306 214 274 198 292 168"/>
+      </g>
+      <!-- cacao pods -->
+      <g transform="translate(392 372) rotate(-24)">
+        <ellipse rx="40" ry="20" fill="#b4542b"/>
+        <path d="M-36 -4 Q0 -18 36 -4" fill="none" stroke="#7d3219" stroke-width="3"/>
+        <path d="M-36 6 Q0 18 36 6" fill="none" stroke="#e08a55" stroke-width="3" opacity=".7"/>
+      </g>
+      <circle cx="190" cy="414" r="7" fill="#5a2f1d"/><circle cx="206" cy="420" r="6" fill="#6b3a24"/>
+      <!-- herbs -->
+      <g fill="#a9b39a"><ellipse cx="34" cy="410" rx="16" ry="5" transform="rotate(-20 34 410)"/><ellipse cx="160" cy="412" rx="13" ry="4" transform="rotate(15 160 412)"/></g>
+    </svg>
+  </div>
+</header>
+
+<section id="day" class="band">
+  <div class="wrap">
+    <h2>מהלך היום</h2>
+    <p>שלושה שלבים שבנויים זה על זה: הידיים, הלב ואז הנשימה. בין השלבים יש הפסקות, ארוחה קלה וזמן לשתף.</p>
+    <div class="steps">
+      <div class="step">
+        <time>09:30</time>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="40" width="40" height="12" rx="6" fill="#a9b39a"/><path d="M32 40 L36 12" stroke="#7a3b1f" stroke-width="4" stroke-linecap="round"/><path d="M36 10 C30 4 42 0 36 -6" stroke="#b9a08b" stroke-width="2.5" fill="none" transform="translate(0 6)"/></svg>
+        <h3>הכנת קטורת</h3>
+        <p>מתחילים בידיים. בוחרים צמחים ושרפים, טוחנים, מערבבים ויוצרים קטורת אישית שלוקחים הביתה. זו כניסה רכה ליום: בלי מסכים ובלי מילים מיותרות.</p>
+      </div>
+      <div class="step">
+        <time>11:30</time>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 28 H50 Q49 48 38 54 H26 Q15 48 14 28Z" fill="#b4542b"/><ellipse cx="32" cy="28" rx="18" ry="4" fill="#4a2516"/><path d="M50 32 Q60 33 56 42 Q53 46 47 44" stroke="#b4542b" stroke-width="4" fill="none"/><path d="M28 20 C24 14 32 12 28 6 M36 20 C40 14 32 12 36 6" stroke="#b9a08b" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        <h3>טקס קקאו</h3>
+        <p>שותים יחד קקאו טקסי טהור, בהכנה איטית ובכוונה. הקקאו מחמם, פותח את הלב ומכין את הגוף לעבודת הנשימה.</p>
+      </div>
+      <div class="step">
+        <time>13:30</time>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="#f2a541" stroke-width="3"/><circle cx="32" cy="32" r="14" fill="none" stroke="#f2a541" stroke-width="3" opacity=".6"/><circle cx="32" cy="32" r="5" fill="#f2a541"/></svg>
+        <h3>נשימת ריברסינג</h3>
+        <p>שוכבים בנוחות, וכל אחד ואחת נושמים נשימה מעגלית ומחוברת, בליווי מוזיקה ובהשגחה צמודה שלי. אחר כך יש זמן לנחות, לכתוב ולשתף.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rebirthing" class="band sage">
+  <div class="wrap two">
+    <div>
+      <h2>מה זה בעצם ריברסינג?</h2>
+      <p>ריברסינג (Rebirthing Breathwork) היא שיטת נשימה מודעת: נושמים ברצף, בלי הפסקה בין השאיפה לנשיפה. הנשימה הזו מאפשרת לגוף לשחרר מתח שנאגר בו, ולפעמים גם רגשות שחיכו לרגע לצאת.</p>
+      <p>כל תהליך שונה. יש מי שחווים רוגע עמוק, יש מי שבוכים או צוחקים, ויש מי שמרגישים עקצוץ בידיים. אני ליד כל אחד ואחת לאורך כל התהליך, ואת הקצב קובעים אתם.</p>
+    </div>
+    <div>
+      <h3>זה בשבילכם אם…</h3>
+      <ul class="tick">
+        <li>אתם מרגישים עומס ורוצים יום אחד לעצור באמת</li>
+        <li>סקרנים לגבי עבודת נשימה ורוצים להתנסות בסביבה בטוחה</li>
+        <li>אוהבים לעבוד עם הידיים ועם טקסים קטנים</li>
+        <li>מחפשים חוויה עמוקה בקבוצה קטנה ואינטימית</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>חשוב לדעת לפני שנרשמים</h2>
+      <p>עבודת נשימה וקקאו טקסי לא מתאימים לכולם. אם אחד מהמצבים כאן נכון לגביכם, ספרו לי לפני ההרשמה, ונבדוק יחד אם להשתתף ובאיזה אופן. במקרה של ספק, כדאי להתייעץ גם עם רופא.</p>
+    </div>
+    <ul class="tick no">
+      <li>היריון</li>
+      <li>מחלות לב, לחץ דם גבוה או אירוע לבבי בעבר</li>
+      <li>אפילפסיה או היסטוריה של פרכוסים</li>
+      <li>משבר נפשי פעיל, או טיפול פסיכיאטרי</li>
+      <li>נטילת תרופות נוגדות דיכאון (חשוב במיוחד לגבי הקקאו)</li>
+      <li>ניתוח שעברתם לאחרונה, גלאוקומה או אסתמה קשה</li>
+    </ul>
+  </div>
+</section>
+
+<section id="details" class="band sage">
+  <div class="wrap">
+    <h2>הפרטים</h2>
+    <div class="facts">
+      <div><small>מתי</small><strong>שישי, 15.1.2027</strong></div>
+      <div><small>שעות</small><strong>09:30–16:00</strong></div>
+      <div><small>איפה</small><strong>סטודיו בפרדס חנה</strong></div>
+      <div><small>מחיר</small><strong>₪480</strong></div>
+    </div>
+    <p style="margin-top:22px"><b>המחיר כולל</b> את כל חומרי הקטורת, קקאו טקסי, ארוחה צמחונית קלה ואת הקטורת שתכינו ותיקחו הביתה. <b>מה להביא:</b> בגדים נוחים, גרביים, שמיכה דקה, בקבוק מים ומחברת.</p>
+    <div class="sample">הפרטים בקוביות הם דוגמה.</div>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="wrap">
+    <h2>שאלות נפוצות</h2>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<section id="register" class="band reg">
+  <div class="wrap two">
+    <div>
+      <h2>שמרו לעצמכם מקום</h2>
+      <p>מלאו את הפרטים ולחצו על "שליחה בוואטסאפ". תיפתח הודעה מוכנה אליי, ואחזור אליכם עם אישור ופרטי תשלום. מספר המקומות מוגבל ל־12.</p>
+      <p style="color:#e3cfbb">מעדיפים לדבר? כתבו לי ישירות בוואטסאפ: <span dir="ltr">050-555-0123</span></p>
+      <div class="sample">מספר הטלפון הוא דוגמה.</div>
+    </div>
+    <form id="f" novalidate>
+      <label>שם מלא<input id="name" name="name" autocomplete="name" required></label>
+      <label>טלפון<input id="phone" name="phone" type="tel" autocomplete="tel" dir="ltr" required></label>
+      <label class="full">איך שמעתם עליי?
+        <select id="src" name="src"><option>אינסטגרם</option><option>פייסבוק</option><option>חבר או חברה</option><option>אחר</option></select>
+      </label>
+      <label class="full">משהו שחשוב שאדע? (אופציונלי)<textarea id="note" name="note" rows="3"></textarea></label>
+      <label class="chk full"><input id="agree" name="agree" type="checkbox"> קראתי את הסעיף "חשוב לדעת לפני שנרשמים", ואם משהו ממנו נוגע אליי אספר עליו</label>
+      <div class="full"><button class="btn" type="submit">שליחה בוואטסאפ</button></div>
+      <div id="ok" class="full" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>יום של נשימה · סדנאות קטורת, קקאו וריברסינג</span><span>הסדנה אינה תחליף לטיפול רפואי או נפשי.</span></div></footer>
+
+<script>
+{
+  const PHONE = "972505550123"; // sample number, replace with the real one
+  const faq = [
+    ["צריך ניסיון קודם בנשימה או במדיטציה?", "לא. היום בנוי גם למי שמתנסים בפעם הראשונה. כל שלב מוסבר ומודגם, ואת התהליך מלווים מקרוב."],
+    ["זה מפחיד? מה אם יעלו רגשות?", "רגשות שעולים הם חלק טבעי מהתהליך, וזה בסדר. אתם תמיד יכולים להאט, לעצור או לפקוח עיניים. אני לידכם כל הזמן."],
+    ["מה ההבדל בין קקאו טקסי לשוקו?", "קקאו טקסי הוא קקאו טהור ומלא שעבר עיבוד מינימלי, בלי סוכר ובלי חלב. הוא עשיר יותר ומשפיע על הגוף בעדינות. מכינים ושותים אותו לאט, בכוונה."],
+    ["אפשר להגיע רק לחלק מהיום?", "היום בנוי כרצף, וכל שלב מכין את הבא, ולכן ההשתתפות היא ביום המלא."],
+    ["מה מדיניות הביטול?", "ביטול עד 7 ימים לפני הסדנה: החזר מלא. אחרי זה אפשר להעביר את המקום למישהו אחר או לסדנה הבאה."],
+    ["יש אוכל במהלך היום?", "כן, ארוחה צמחונית קלה. כדאי לא לאכול ארוחה כבדה בבוקר, כי נשימה עובדת טוב יותר על בטן קלה."]
+  ];
+  document.getElementById("faqList").innerHTML = faq.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+
+  const f = document.getElementById("f"), ok = document.getElementById("ok");
+  f.addEventListener("submit", e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    if (!v("name") || !v("phone")) { ok.style.display = "block"; ok.textContent = "חסרים שם וטלפון."; return; }
+    const msg = `היי! אשמח להירשם ליום הנשימה, הקקאו והקטורת.\nשם: ${v("name")}\nטלפון: ${v("phone")}\nשמעתי על הסדנה מ: ${v("src")}` + (v("note") ? `\nחשוב לי לציין: ${v("note")}` : "") + (document.getElementById("agree").checked ? "\nקראתי את סעיף \"חשוב לדעת\"." : "");
+    const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+    ok.style.display = "block";
+    ok.innerHTML = "ההודעה מוכנה. <a id='wa' target='_blank' rel='noopener'>לחצו כאן כדי לפתוח אותה בוואטסאפ</a>, ואז שלחו.";
+    document.getElementById("wa").href = url;
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
